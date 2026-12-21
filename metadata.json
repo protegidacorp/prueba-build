@@ -1,0 +1,8 @@
+{
+  "name": "AI for Entrepreneurs and Dreamers",
+  "description": "Sitio web de evento de tres días sobre inteligencia artificial, emprendimiento, producto e imaginación aplicada. 21–23 de octubre de 2027, Madrid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
